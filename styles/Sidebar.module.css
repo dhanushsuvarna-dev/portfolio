@@ -1,0 +1,41 @@
+.sidebar {
+  background: var(--sidebar-bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 48px;
+  height: calc(100vh - 30px - 25px);
+}
+
+.iconContainer {
+  cursor: pointer;
+  width: 100%;
+}
+
+.iconContainer:hover {
+  background: var(--sidebar-hover-bg);
+}
+
+.iconContainer {
+  transition: background-color 0.2s ease;
+}
+
+.active {
+  border-left: 2px solid var(--accent-color);
+}
+
+.icon {
+  height: 48px;
+  width: 48px;
+  padding: 0.65rem 0;
+  display: block;
+  margin: 0 auto;
+  color: var(--text-subtle);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.iconContainer:hover .icon,
+.active .icon {
+  color: var(--accent-color);
+  transform: scale(1.05);
+}
