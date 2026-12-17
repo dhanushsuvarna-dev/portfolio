@@ -48,3 +48,4 @@ Then visit `http://localhost:8000`. Press `Ctrl+C` in PowerShell to stop the ser
 6. Visit the published URL and test the Home, Resume, and Bio-data navigation, the PDF download, and the GitHub, LeetCode, and email links.
 
 GitHub Pages hosts static files. This site does not need a build step or a backend server.
+"# portfolio" 
